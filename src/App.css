@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.app {
+    display: grid;
+    grid-template-rows: 80px auto;
+}
+.align_center{
+  display: flex;
+  align-items: center; 
+}
